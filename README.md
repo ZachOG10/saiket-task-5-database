@@ -39,7 +39,7 @@ CREATE TABLE users (
 - **400**: invalid data (name, email or age)
 - **404**: user not found
 - **409**: email already exists
-- **500**: unexpected server error (This field was handled by the code, not triggered in testing)
+- **500**: unexpected server error (This was handled by the code, not triggered in testing)
 
 ## Security
 - All SQL uses parameterized queries ($1, $2, ...) to prevent SQL injection.
